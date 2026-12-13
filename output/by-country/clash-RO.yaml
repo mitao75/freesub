@@ -5,12 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - xiaohe
-  type: ss
-  server: 82.152.132.211
-  port: 8044
-  cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  type: vless
+  server: 45.12.30.196
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-ccc0e8cd3a83
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: fgzb39ezu86s.ycz7syeeu3is.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/ccc0e8cd3a83
+    headers:
+      Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
