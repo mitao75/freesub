@@ -5,99 +5,89 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vmess
-  server: 104.18.37.116
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /sg-orcl
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 104.21.46.87
+  server: 172.64.146.66
   port: 443
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lunex.zonexbest.xyz
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /Lunex
+    path: /sg-orcl
     headers:
-      Host: lunex.zonexbest.xyz
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 03 - xiaohe
-  type: vmess
-  server: 104.17.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.21.73.135
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /api/ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 - name: 🌐 其他地区 (Other) 04 - xiaohe
-  type: vmess
-  server: 104.18.32.47
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /sg-orcl
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 05 - xiaohe
-  type: vmess
-  server: 172.64.155.209
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /sg-orcl
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 06 - xiaohe
-  type: vmess
-  server: 172.64.155.209
+  type: vless
+  server: x9f2.guiming.net
   port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  uuid: cbf3b4be-b3a8-4f70-bd28-988e72f7d46d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: x9f2.guiming.net
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /d8f3k2m9
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: x9f2.guiming.net
 proxy-groups:
 - name: PROXIES
   type: select
